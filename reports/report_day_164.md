@@ -1,16 +1,16 @@
 # Edge report (last 164 days)
 
-As of: 2026-12-04T17:00:19.450735+00:00
+As of: 2026-12-04T23:47:44.628414+00:00
 
 ## Total
-- Trades resolved: **1808** (open: 1)
+- Trades resolved: **1809** (open: 0)
 - Win rate: **8.5%** (95% CI: 7.3% to 9.9%)
-- Net P&L: **$-92.33**
+- Net P&L: **$-92.51**
 - Capital deployed: $27,135.00  -> ROI: **-0.34%**
-- Fees+slippage paid: $81.36
+- Fees+slippage paid: $81.41
 
 ## Losers (negative net P&L, ≥5 trades)
-- **nsigma_fade** — 859 trades, WR 9.6%, net $-42.86
+- **nsigma_fade** — 860 trades, WR 9.5%, net $-43.04
 - **breakout_donchian** — 623 trades, WR 5.3%, net $-32.26
 - **momentum_ema_cross** — 326 trades, WR 12.0%, net $-17.21
 
@@ -19,12 +19,12 @@ As of: 2026-12-04T17:00:19.450735+00:00
 |---|---:|---:|---:|---:|---:|---:|
 | momentum_ema_cross | 326 | 12.0% | 8.9% | $-17.21 | -0.35% | $4,890.00 |
 | breakout_donchian | 623 | 5.3% | 3.8% | $-32.26 | -0.35% | $9,345.00 |
-| nsigma_fade | 859 | 9.6% | 7.8% | $-42.86 | -0.33% | $12,900.00 |
+| nsigma_fade | 860 | 9.5% | 7.8% | $-43.04 | -0.33% | $12,900.00 |
 
 ## By regime
 | key | n | WR | WLB | net P&L | ROI | deployed |
 |---|---:|---:|---:|---:|---:|---:|
-| trending_down | 51 | 13.7% | 6.8% | $-2.35 | -0.30% | $780.00 |
+| trending_down | 52 | 13.5% | 6.7% | $-2.53 | -0.32% | $780.00 |
 | trending_up | 169 | 13.0% | 8.8% | $-8.69 | -0.34% | $2,535.00 |
 | high_vol | 243 | 15.6% | 11.6% | $-12.61 | -0.35% | $3,645.00 |
 | mixed | 329 | 11.8% | 8.8% | $-16.67 | -0.34% | $4,935.00 |
@@ -34,7 +34,7 @@ As of: 2026-12-04T17:00:19.450735+00:00
 | key | n | WR | WLB | net P&L | ROI | deployed |
 |---|---:|---:|---:|---:|---:|---:|
 | SHORT | 455 | 9.4% | 7.1% | $-22.58 | -0.33% | $6,825.00 |
-| LONG | 1353 | 8.2% | 6.9% | $-69.74 | -0.34% | $20,310.00 |
+| LONG | 1354 | 8.2% | 6.9% | $-69.92 | -0.34% | $20,310.00 |
 
 ## By day
 | key | n | WR | WLB | net P&L | ROI | deployed |
