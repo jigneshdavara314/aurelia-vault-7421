@@ -1,6 +1,6 @@
-# Edge report (last 164 days)
+# Edge report (last 165 days)
 
-As of: 2026-12-04T23:47:44.628414+00:00
+As of: 2026-12-05T06:13:28.147942+00:00
 
 ## Total
 - Trades resolved: **1809** (open: 0)
