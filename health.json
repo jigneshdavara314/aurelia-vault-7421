@@ -1,12 +1,14 @@
 {
-  "ts": 1796485161994,
+  "ts": 1796509774239,
   "today_utc": "2026-12-05",
-  "score": 10,
+  "score": 8,
   "max_score": 10,
   "failures": [],
-  "warnings": [],
+  "warnings": [
+    "no signals emitted in last 24h \u2014 strategies may be silently filtering all setups"
+  ],
   "metrics": {
-    "patterns_total": 114238,
+    "patterns_total": 114310,
     "patterns_last_run_day": "2026-12-05",
     "patterns_new_today": 4,
     "patterns_cumulative_new": 2822,
@@ -14,17 +16,17 @@
     "patterns_by_tier": {
       "trial": 18,
       "active": 0,
-      "candidate": 114220
+      "candidate": 114292
     },
     "discoveries_total": 2704,
     "discoveries_last_run_day": "2026-12-05",
     "discoveries_days_run_count": 162,
     "discoveries_retired": 1004,
-    "signal_events_24h": 13,
-    "signals_emitted_24h": 1,
-    "trades_opened_24h": 1,
+    "signal_events_24h": 12,
+    "signals_emitted_24h": 0,
+    "trades_opened_24h": 0,
     "emissions_by_strategy_7d": {
-      "breakout_donchian": 5,
+      "breakout_donchian": 4,
       "momentum_ema_cross": 3,
       "nsigma_fade": 10
     },
