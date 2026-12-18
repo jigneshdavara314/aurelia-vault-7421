@@ -1,23 +1,23 @@
 # Edge report (last 178 days)
 
-As of: 2026-12-18T19:57:34.941916+00:00
+As of: 2026-12-18T23:26:18.387834+00:00
 
 ## Total
-- Trades resolved: **1845** (open: 1)
+- Trades resolved: **1846** (open: 1)
 - Win rate: **9.0%** (95% CI: 7.8% to 10.4%)
-- Net P&L: **$-94.38**
-- Capital deployed: $27,690.00  -> ROI: **-0.34%**
-- Fees+slippage paid: $83.03
+- Net P&L: **$-94.29**
+- Capital deployed: $27,705.00  -> ROI: **-0.34%**
+- Fees+slippage paid: $83.07
 
 ## Losers (negative net P&L, ≥5 trades)
 - **nsigma_fade** — 882 trades, WR 10.1%, net $-44.17
 - **breakout_donchian** — 628 trades, WR 5.6%, net $-32.50
-- **momentum_ema_cross** — 335 trades, WR 12.5%, net $-17.71
+- **momentum_ema_cross** — 336 trades, WR 12.8%, net $-17.62
 
 ## By strategy
 | key | n | WR | WLB | net P&L | ROI | deployed |
 |---|---:|---:|---:|---:|---:|---:|
-| momentum_ema_cross | 335 | 12.5% | 9.4% | $-17.71 | -0.35% | $5,040.00 |
+| momentum_ema_cross | 336 | 12.8% | 9.6% | $-17.62 | -0.35% | $5,055.00 |
 | breakout_donchian | 628 | 5.6% | 4.0% | $-32.50 | -0.34% | $9,420.00 |
 | nsigma_fade | 882 | 10.1% | 8.3% | $-44.17 | -0.33% | $13,230.00 |
 
@@ -25,7 +25,7 @@ As of: 2026-12-18T19:57:34.941916+00:00
 | key | n | WR | WLB | net P&L | ROI | deployed |
 |---|---:|---:|---:|---:|---:|---:|
 | trending_down | 54 | 14.8% | 7.7% | $-2.56 | -0.32% | $810.00 |
-| trending_up | 181 | 13.8% | 9.5% | $-9.62 | -0.35% | $2,730.00 |
+| trending_up | 182 | 14.3% | 9.9% | $-9.53 | -0.35% | $2,745.00 |
 | high_vol | 244 | 15.6% | 11.6% | $-12.78 | -0.35% | $3,660.00 |
 | mixed | 330 | 12.1% | 9.0% | $-16.58 | -0.33% | $4,950.00 |
 | ranging | 1036 | 5.3% | 4.1% | $-52.84 | -0.34% | $15,540.00 |
@@ -34,7 +34,7 @@ As of: 2026-12-18T19:57:34.941916+00:00
 | key | n | WR | WLB | net P&L | ROI | deployed |
 |---|---:|---:|---:|---:|---:|---:|
 | SHORT | 470 | 10.2% | 7.8% | $-23.40 | -0.33% | $7,050.00 |
-| LONG | 1375 | 8.6% | 7.2% | $-70.98 | -0.34% | $20,640.00 |
+| LONG | 1376 | 8.6% | 7.3% | $-70.89 | -0.34% | $20,655.00 |
 
 ## By day
 | key | n | WR | WLB | net P&L | ROI | deployed |
