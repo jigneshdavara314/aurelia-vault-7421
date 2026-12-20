@@ -1,25 +1,25 @@
-# Edge report (last 179 days)
+# Edge report (last 180 days)
 
-As of: 2026-12-19T21:43:22.138726+00:00
+As of: 2026-12-20T00:07:37.222594+00:00
 
 ## Total
-- Trades resolved: **1851** (open: 3)
-- Win rate: **9.1%** (95% CI: 7.8% to 10.5%)
-- Net P&L: **$-94.54**
+- Trades resolved: **1854** (open: 0)
+- Win rate: **9.1%** (95% CI: 7.9% to 10.5%)
+- Net P&L: **$-94.71**
 - Capital deployed: $27,810.00  -> ROI: **-0.34%**
-- Fees+slippage paid: $83.30
+- Fees+slippage paid: $83.43
 
 ## Losers (negative net P&L, ≥5 trades)
-- **nsigma_fade** — 883 trades, WR 10.1%, net $-44.21
-- **breakout_donchian** — 629 trades, WR 5.6%, net $-32.58
-- **momentum_ema_cross** — 339 trades, WR 13.0%, net $-17.75
+- **nsigma_fade** — 884 trades, WR 10.2%, net $-44.19
+- **breakout_donchian** — 630 trades, WR 5.6%, net $-32.68
+- **momentum_ema_cross** — 340 trades, WR 12.9%, net $-17.84
 
 ## By strategy
 | key | n | WR | WLB | net P&L | ROI | deployed |
 |---|---:|---:|---:|---:|---:|---:|
-| momentum_ema_cross | 339 | 13.0% | 9.8% | $-17.75 | -0.35% | $5,100.00 |
-| breakout_donchian | 629 | 5.6% | 4.0% | $-32.58 | -0.34% | $9,450.00 |
-| nsigma_fade | 883 | 10.1% | 8.3% | $-44.21 | -0.33% | $13,260.00 |
+| momentum_ema_cross | 340 | 12.9% | 9.8% | $-17.84 | -0.35% | $5,100.00 |
+| breakout_donchian | 630 | 5.6% | 4.0% | $-32.68 | -0.35% | $9,450.00 |
+| nsigma_fade | 884 | 10.2% | 8.4% | $-44.19 | -0.33% | $13,260.00 |
 
 ## By regime
 | key | n | WR | WLB | net P&L | ROI | deployed |
@@ -28,13 +28,13 @@ As of: 2026-12-19T21:43:22.138726+00:00
 | trending_up | 183 | 14.8% | 10.3% | $-9.43 | -0.34% | $2,745.00 |
 | high_vol | 244 | 15.6% | 11.6% | $-12.78 | -0.35% | $3,660.00 |
 | mixed | 332 | 12.0% | 9.0% | $-16.76 | -0.34% | $4,980.00 |
-| ranging | 1038 | 5.3% | 4.1% | $-53.01 | -0.34% | $15,615.00 |
+| ranging | 1041 | 5.4% | 4.2% | $-53.18 | -0.34% | $15,615.00 |
 
 ## By side
 | key | n | WR | WLB | net P&L | ROI | deployed |
 |---|---:|---:|---:|---:|---:|---:|
-| SHORT | 471 | 10.2% | 7.8% | $-23.44 | -0.33% | $7,080.00 |
-| LONG | 1380 | 8.7% | 7.3% | $-71.10 | -0.34% | $20,730.00 |
+| SHORT | 472 | 10.4% | 7.9% | $-23.42 | -0.33% | $7,080.00 |
+| LONG | 1382 | 8.7% | 7.3% | $-71.29 | -0.34% | $20,730.00 |
 
 ## By day
 | key | n | WR | WLB | net P&L | ROI | deployed |
