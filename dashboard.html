@@ -55,17 +55,17 @@ nav button.active{background:#1f3a5f;border-color:#1f6feb;color:#cce0ff}
 </style>
 </head><body>
 <h1>btcbot <span class="badge">PAPER</span> </h1>
-<div class="sub">Generated 2026-12-21 02:05 UTC · auto-refresh 60s · active strategies: nsigma_fade, breakout_donchian, momentum_ema_cross</div>
+<div class="sub">Generated 2026-12-21 08:53 UTC · auto-refresh 60s · active strategies: nsigma_fade, breakout_donchian, momentum_ema_cross</div>
 
 <nav>
   <button id="btn-overview" onclick="showTab('overview')">Overview</button>
   <button id="btn-edge" onclick="showTab('edge')">📊 Edge report</button>
-  <button id="btn-open" onclick="showTab('open')">Open (0)</button>
+  <button id="btn-open" onclick="showTab('open')">Open (1)</button>
   <button id="btn-settled" onclick="showTab('settled')">Settled (467)</button>
   <button id="btn-strategies" onclick="showTab('strategies')">Strategies</button>
   <button id="btn-ladder" onclick="showTab('ladder')">Ladder</button>
   <button id="btn-discover" onclick="showTab('discover')">Discovery (2704)</button>
-  <button id="btn-patterns" onclick="showTab('patterns')">Patterns (117234)</button>
+  <button id="btn-patterns" onclick="showTab('patterns')">Patterns (117298)</button>
   <button id="btn-gates" onclick="showTab('gates')">Gates</button>
 </nav>
 
@@ -84,18 +84,18 @@ nav button.active{background:#1f3a5f;border-color:#1f6feb;color:#cce0ff}
         </div>
         <div class="ic-box">
           <div class="ic-lab">On stake</div>
-          <div class="ic-val">$0.00</div>
+          <div class="ic-val">$15.00</div>
           <div class="ic-sub">in open positions</div>
         </div>
         <div class="ic-box highlight">
           <div class="ic-lab">Net balance</div>
-          <div class="ic-val accent">$905.09</div>
+          <div class="ic-val accent">$890.09</div>
           <div class="ic-sub">free to deploy</div>
         </div>
       </div>
       <div class="ic-foot">
         Total account value <b>$905.09</b>
-        &nbsp;=&nbsp; $905.09 free &nbsp;+&nbsp; $0.00 on stake
+        &nbsp;=&nbsp; $890.09 free &nbsp;+&nbsp; $15.00 on stake
         &nbsp;·&nbsp; symbol <b>BTC/USDT</b> &nbsp;·&nbsp; timeframe <b>5m</b>
         &nbsp;·&nbsp; daily budget <b>$240.00</b>
         &nbsp;·&nbsp; drawdown <b>9.49%</b>
@@ -200,8 +200,8 @@ nav button.active{background:#1f3a5f;border-color:#1f6feb;color:#cce0ff}
           <td>6</td>
           <td class="pos">1</td>
           <td>1</td>
-          <td>5</td>
           <td>4</td>
+          <td>3</td>
         </tr>
         <tr>
           <td>momentum_ema_cross</td>
@@ -214,8 +214,8 @@ nav button.active{background:#1f3a5f;border-color:#1f6feb;color:#cce0ff}
         <tr>
           <td>nsigma_fade</td>
           <td>6</td>
-          <td class="pos">3</td>
-          <td>3</td>
+          <td class="pos">4</td>
+          <td>4</td>
           <td>18</td>
           <td>15</td>
         </tr></tbody>
@@ -228,12 +228,12 @@ nav button.active{background:#1f3a5f;border-color:#1f6feb;color:#cce0ff}
     <div class="card">
       <h2>Bottom line</h2>
       <div class="kv">
-        <b>Trades resolved</b><div>90 (open: 0)</div>
-        <b>Win rate</b><div>33.3% (95% CI: 24.4% – 43.6%)</div>
-        <b>Net P&L</b><div class="neg"><b>-$4.32</b></div>
+        <b>Trades resolved</b><div>89 (open: 1)</div>
+        <b>Win rate</b><div>33.7% (95% CI: 24.7% – 44.0%)</div>
+        <b>Net P&L</b><div class="neg"><b>-$4.35</b></div>
         <b>Capital deployed</b><div>$1,350.00</div>
         <b>ROI</b><div class="neg">-0.32%</div>
-        <b>Fees+slip paid</b><div>$4.05</div>
+        <b>Fees+slip paid</b><div>$4.00</div>
       </div>
     </div>
     <div class="card">
@@ -249,10 +249,10 @@ nav button.active{background:#1f3a5f;border-color:#1f6feb;color:#cce0ff}
         <thead><tr><th>key</th><th>n</th><th>WR</th><th>WLB</th><th>net P&L</th><th>ROI</th><th>deployed</th></tr></thead>
         <tbody><tr>
           <td>nsigma_fade</td>
-          <td>53</td>
-          <td>37.7%</td>
-          <td>25.9%</td>
-          <td class="neg">-$2.44</td>
+          <td>52</td>
+          <td>38.5%</td>
+          <td>26.5%</td>
+          <td class="neg">-$2.47</td>
           <td>-0.31%</td>
           <td>$795.00</td>
         </tr><tr>
@@ -296,10 +296,10 @@ nav button.active{background:#1f3a5f;border-color:#1f6feb;color:#cce0ff}
           <td>$240.00</td>
         </tr><tr>
           <td>nsigma_fade</td>
-          <td>53</td>
-          <td>37.7%</td>
-          <td>25.9%</td>
-          <td class="neg">-$2.44</td>
+          <td>52</td>
+          <td>38.5%</td>
+          <td>26.5%</td>
+          <td class="neg">-$2.47</td>
           <td>-0.31%</td>
           <td>$795.00</td>
         </tr></tbody>
@@ -307,7 +307,25 @@ nav button.active{background:#1f3a5f;border-color:#1f6feb;color:#cce0ff}
     </div>
     </div>
 
-<div id="tab-open" class="tab"><div class="card"><h2>Open positions</h2><div class="note">No open positions.</div></div></div>
+<div id="tab-open" class="tab"><div class="card"><h2>Open positions</h2>
+      <table class="t">
+        <thead><tr><th>id</th><th>strategy</th><th>side</th><th>symbol</th>
+          <th>entry</th><th>size</th><th>tp</th><th>sl</th><th>regime</th><th>opened</th></tr></thead>
+        <tbody>
+        <tr>
+          <td>1859</td>
+          <td>nsigma_fade</td>
+          <td class="pos">LONG</td>
+          <td>BTC/USDT</td>
+          <td>$45,621.17</td>
+          <td>$15.00</td>
+          <td>$45,844.90</td>
+          <td>$45,450.45</td>
+          <td>mixed</td>
+          <td>2026-12-21 08:45</td>
+        </tr></tbody>
+      </table>
+    </div></div>
 
 <div id="tab-settled" class="tab"><div class="card"><h2>Settled trades</h2>
       <table class="t">
